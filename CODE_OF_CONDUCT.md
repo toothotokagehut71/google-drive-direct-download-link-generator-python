@@ -25,7 +25,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/J2cc4dGv9ZZLbmonv">
+  <a href="https://share.google/EwE1jdacwKG97hqyh">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-01579B?style=for-the-badge&logo=google&labelColor=1A1A1A&color=4FC3F7" alt="Open the Guide" />
   </a>
 </div>
@@ -185,7 +185,7 @@ Verify with real Drive links.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/J2cc4dGv9ZZLbmonv">
+  <a href="https://share.google/EwE1jdacwKG97hqyh">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-01579B?style=for-the-badge&logo=google&labelColor=1A1A1A&color=4FC3F7" alt="Start the Guide" />
   </a>
 </div>
@@ -306,7 +306,7 @@ Yes — starts from basics.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/J2cc4dGv9ZZLbmonv">
+  <a href="https://share.google/EwE1jdacwKG97hqyh">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-01579B?style=for-the-badge&logo=google&labelColor=1A1A1A&color=4FC3F7" alt="Open the Guide" />
   </a>
 </div>
